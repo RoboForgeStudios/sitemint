@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SiteMint — Privacy Policy</title>
+  <meta name="description" content="Privacy Policy for SiteMint offline field inspection and branded PDF reporting app by RoboForge Studios.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="index.html" class="brand" aria-label="SiteMint home">
+        <img src="assets/icon.png" alt="SiteMint mark" class="brand__icon" width="30" height="30">
+        <span class="brand__name">SiteMint</span>
+        <span class="brand__tag">Legal Monograph</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="index.html">Overview</a>
+        <a href="index.html#specifications">Specifications</a>
+        <a href="index.html#pricing">Pricing</a>
+        <a href="privacy.html" aria-current="page">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="legal-hero">
+      <div class="container">
+        <div class="eyebrow">DOC 01 · PRIVACY POLICY</div>
+        <h1>Privacy Policy</h1>
+        <div class="legal-meta">
+          <span>Developer: RoboForge Studios</span>
+          <span>Package: <code>com.roboforgestudios.sitemint</code></span>
+          <span>Effective: January 1, 2027</span>
+          <span>Version: 1.0</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container legal-layout">
+      <aside class="legal-toc" aria-label="Clauses">
+        <div class="legal-toc__label">Contents</div>
+        <ol>
+          <li><a href="#p1"><span>§ 01</span> Local-Only Data</a></li>
+          <li><a href="#p2"><span>§ 02</span> Zero Ads &amp; Tracking</a></li>
+          <li><a href="#p3"><span>§ 03</span> Minimal Permissions</a></li>
+          <li><a href="#p4"><span>§ 04</span> Google Play Billing</a></li>
+          <li><a href="#p5"><span>§ 05</span> Retention &amp; Deletion</a></li>
+          <li><a href="#p6"><span>§ 06</span> Children’s Privacy</a></li>
+          <li><a href="#p7"><span>§ 07</span> Policy Changes</a></li>
+          <li><a href="#p8"><span>§ 08</span> Contact</a></li>
+          <li><a href="#p9"><span>§ 09</span> EN / RU / KK Summary</a></li>
+        </ol>
+      </aside>
+
+      <article class="legal-body">
+        <div class="legal-callout">
+          <strong>Short Version:</strong> SiteMint works strictly offline on your Android device. We do not require an account, do not operate cloud servers for your inspections, do not show ads, and do not collect, sell, or share your personal data.
+        </div>
+
+        <section class="legal-section" id="p1">
+          <div class="legal-section__head"><span class="legal-section__num">§ 01</span><h2>Data Stored Locally on Your Device</h2></div>
+          <p>All inspection projects, punch list items, checklists, company branding settings, signatures, annotated photos, and generated PDF or CSV reports are stored exclusively in the app-private local database (Room SQLite) and internal application storage on your device. RoboForge Studios cannot access, view, or transmit any of this content.</p>
+        </section>
+
+        <section class="legal-section" id="p2">
+          <div class="legal-section__head"><span class="legal-section__num">§ 02</span><h2>Zero Ads, Zero Tracking, Zero Cloud Accounts</h2></div>
+          <ul>
+            <li><strong>No Advertising ID:</strong> The <code>com.google.android.gms.permission.AD_ID</code> permission is explicitly removed from the application manifest.</li>
+            <li><strong>No Analytics or Ad SDKs:</strong> SiteMint does not integrate third-party advertising networks or behavioral analytics trackers.</li>
+            <li><strong>No Mandatory Sign-In:</strong> Every core workflow operates without creating an account or submitting an email address.</li>
+          </ul>
+        </section>
+
+        <section class="legal-section" id="p3">
+          <div class="legal-section__head"><span class="legal-section__num">§ 03</span><h2>Permissions We Use (Minimal by Design)</h2></div>
+          <ul>
+            <li><strong>Camera (optional, <code>android.hardware.camera required="false"</code>):</strong> Used only when you choose to take an inspection photo inside the app. Photos are stored privately in internal app storage.</li>
+            <li><strong>Android Photo Picker (<code>PickVisualMedia</code>):</strong> Used when selecting existing photos or your company logo. We request zero broad storage permissions — no <code>READ_EXTERNAL_STORAGE</code>, <code>WRITE_EXTERNAL_STORAGE</code>, or <code>MANAGE_EXTERNAL_STORAGE</code>.</li>
+            <li><strong>Sharing via <code>FileProvider</code>:</strong> PDF and CSV reports leave your device only when you explicitly tap Share and select a destination app (such as email, messaging, or print).</li>
+          </ul>
+        </section>
+
+        <section class="legal-section" id="p4">
+          <div class="legal-section__head"><span class="legal-section__num">§ 04</span><h2>In-App Purchases (Google Play Billing)</h2></div>
+          <p>Optional Pro upgrades (<code>pro_yearly</code>, <code>pro_lifetime</code>, <code>pro_monthly</code>) are processed directly by Google Play Billing. Payment details are handled exclusively by Google and never touch SiteMint or RoboForge Studios. For more information, review <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google’s Privacy Policy</a>.</p>
+        </section>
+
+        <section class="legal-section" id="p5">
+          <div class="legal-section__head"><span class="legal-section__num">§ 05</span><h2>Data Retention &amp; Deletion</h2></div>
+          <p>Because your data resides solely on your device, you retain complete control over it. You can delete individual inspections or photos inside SiteMint, clear application storage in Android Settings, or uninstall SiteMint to permanently remove all local records.</p>
+        </section>
+
+        <section class="legal-section" id="p6">
+          <div class="legal-section__head"><span class="legal-section__num">§ 06</span><h2>Children’s Privacy</h2></div>
+          <p>SiteMint is a professional field inspection application intended for adults and business workflows. It does not knowingly collect personal information from children.</p>
+        </section>
+
+        <section class="legal-section" id="p7">
+          <div class="legal-section__head"><span class="legal-section__num">§ 07</span><h2>Changes to This Policy</h2></div>
+          <p>If SiteMint’s data handling changes in a future update, we will revise this document and update the effective date listed at the top of the page. Related usage rules are published in our <a href="terms.html">Terms of Service</a>.</p>
+        </section>
+
+        <section class="legal-section" id="p8">
+          <div class="legal-section__head"><span class="legal-section__num">§ 08</span><h2>Contact</h2></div>
+          <p>If you have questions about this Privacy Policy, contact RoboForge Studios at <a href="mailto:support@roboforgestudios.com">support@roboforgestudios.com</a>.</p>
+        </section>
+
+        <section class="legal-section" id="p9">
+          <div class="legal-section__head"><span class="legal-section__num">§ 09</span><h2>Summary (EN / RU / KK)</h2></div>
+          <div class="summary-grid">
+            <div class="summary-cell">
+              <div class="summary-cell__lang">English · EN</div>
+              <p>Offline local storage only. No cloud, no ads, no accounts, no broad storage permissions. Optional camera for site photos; Billing handled by Google Play.</p>
+            </div>
+            <div class="summary-cell">
+              <div class="summary-cell__lang">Русский · RU</div>
+              <p>Все проекты, фото, подписи и PDF-отчёты хранятся только на вашем смартфоне. Без облака, аккаунтов, рекламы и разрешений на доступ ко всей памяти. Оплата Pro — через Google Play.</p>
+            </div>
+            <div class="summary-cell">
+              <div class="summary-cell__lang">Қазақша · KK</div>
+              <p>Барлық нысандар, фотосуреттер, қолтаңбалар және PDF-есептер тек смартфоныңызда сақталады. Бұлтсыз, тіркеусіз және жарнамасыз. Pro төлемдері тек Google Play арқылы өңделеді.</p>
+            </div>
+          </div>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div class="footer-left">
+        <strong>SiteMint — RoboForge Studios</strong>
+        <span>com.roboforgestudios.sitemint · &copy; 2027</span>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Overview</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="mailto:support@roboforgestudios.com">support@roboforgestudios.com</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
