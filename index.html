@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SiteMint — Offline Field Inspection &amp; Branded PDF Studio</title>
+  <meta name="description" content="Turn field photos into client-ready multi-page PDF inspection reports directly on Android — even underground without signal. Built by RoboForge Studios.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="index.html" class="brand" aria-label="SiteMint home">
+        <img src="assets/icon.png" alt="SiteMint mark" class="brand__icon" width="30" height="30">
+        <span class="brand__name">SiteMint</span>
+        <span class="brand__tag">Field Studio · v1.0</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#workflow" data-i18n="nav_workflow">Workflow</a>
+        <a href="#specifications" data-i18n="nav_specs">Specifications</a>
+        <a href="#pricing" data-i18n="nav_pricing">Pricing</a>
+        <a href="privacy.html" data-i18n="nav_privacy">Privacy</a>
+        <a href="terms.html" data-i18n="nav_terms">Terms</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-lang="ru" aria-pressed="false">RU</button>
+        <button type="button" data-lang="kk" aria-pressed="false">KK</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Asymmetric Editorial Hero -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div>
+          <div class="eyebrow" data-i18n="hero_eyebrow">SPEC 01 · OFFLINE ANDROID INSPECTION ENGINE</div>
+          <h1 class="hero__title" data-i18n="hero_title">Field photos into client-ready PDF reports. Even six floors underground.</h1>
+          <p class="hero__lead" data-i18n="hero_lead">
+            SiteMint is a precision offline inspection studio for site engineers, apartment handover specialists, architects, and contractors. Annotate defects, collect on-screen signatures, and issue branded A4 or Letter PDF reports without accounts, ads, or cell signal.
+          </p>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="https://play.google.com/store/apps/details?id=com.roboforgestudios.sitemint" rel="noopener noreferrer" data-i18n="cta_play">Get on Google Play</a>
+            <a class="btn btn--ghost" href="#specifications" data-i18n="cta_spec">Read Technical Spec →</a>
+          </div>
+          <div class="metrics-ledger">
+            <div>
+              <div class="metric__val">234<span> ms</span></div>
+              <div class="metric__label" data-i18n="metric_pdf">A4 PDF render on-device</div>
+            </div>
+            <div>
+              <div class="metric__val">0<span> B</span></div>
+              <div class="metric__label" data-i18n="metric_cloud">Cloud telemetry &amp; ads</div>
+            </div>
+            <div>
+              <div class="metric__val">EN · RU · KK</div>
+              <div class="metric__label" data-i18n="metric_lang">Trilingual UTF-8 engine</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-plate" aria-label="SiteMint live device captures">
+          <div class="plate-meta">
+            <span>A4 · 210 × 297 MM</span>
+            <span class="plate-status">OFFLINE READY</span>
+          </div>
+          <div class="plate-stage">
+            <div class="device device--back">
+              <div class="device__screen">
+                <img src="assets/screen-markup.webp" alt="SiteMint photo markup canvas with vector arrows, circle, and numbered callout pins" width="540" height="1116">
+              </div>
+            </div>
+            <div class="device device--front">
+              <div class="device__screen">
+                <img src="assets/screen-pdf.webp" alt="SiteMint branded multi-page A4 PDF report preview" width="540" height="1116">
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 4-Stage Field Workflow Matrix -->
+    <section class="section" id="workflow">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <div class="eyebrow" data-i18n="wf_eyebrow">01 — FIELD WORKFLOW</div>
+            <h2 class="section__title" data-i18n="wf_title">Built for concrete stairwells, not conference Wi-Fi.</h2>
+          </div>
+          <p class="section__desc" data-i18n="wf_desc">
+            Every core operation executes directly against local SQLite and app-private storage so teams can inspect, annotate, sign, and hand over a report before leaving the site.
+          </p>
+        </div>
+
+        <div class="workflow-grid">
+          <article class="workflow-cell">
+            <span class="workflow-cell__idx">01 / CAPTURE</span>
+            <h3 data-i18n="wf1_title">Structured Checklists</h3>
+            <p data-i18n="wf1_body">Start in seconds from 5 localized templates — Apartment Handover, Construction Walkthrough, Home Inspection, Electrical Safety, and Rental Move-In — or build custom Pro lists.</p>
+            <span class="workflow-cell__spec">ROOM · OFFLINE DB</span>
+          </article>
+          <article class="workflow-cell">
+            <span class="workflow-cell__idx">02 / ANNOTATE</span>
+            <h3 data-i18n="wf2_title">Vector Photo Markup</h3>
+            <p data-i18n="wf2_body">Draw high-contrast arrows, circles, frames, numbered callout pins, and text labels right on each photo. Automatic EXIF orientation fix and memory-safe 1920px downscaling.</p>
+            <span class="workflow-cell__spec">CANVAS · &le; 1920 PX</span>
+          </article>
+          <article class="workflow-cell">
+            <span class="workflow-cell__idx">03 / SIGN OFF</span>
+            <h3 data-i18n="wf3_title">On-Screen Signatures</h3>
+            <p data-i18n="wf3_body">Capture smooth inspector and client signatures directly on glass as transparent Bézier PNGs and embed them neatly into the final PDF sign-off block.</p>
+            <span class="workflow-cell__spec">BÉZIER · PNG 900×320</span>
+          </article>
+          <article class="workflow-cell">
+            <span class="workflow-cell__idx">04 / DELIVER</span>
+            <h3 data-i18n="wf4_title">Branded PDF &amp; CSV</h3>
+            <p data-i18n="wf4_body">Generate paginated A4 or US Letter reports with company logo, KPI summary tiles, severity tags, cost estimates, and Excel-ready UTF-8 BOM CSV exports.</p>
+            <span class="workflow-cell__spec">PDFDOCUMENT · CSV BOM</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Matte Obsidian Instrument Showcase -->
+    <section class="section section--obsidian" id="modules">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <div class="eyebrow eyebrow--dark" data-i18n="mod_eyebrow">02 — INSTRUMENT INSPECTION</div>
+            <h2 class="section__title" data-i18n="mod_title">Real device captures from the production build.</h2>
+          </div>
+          <p class="section__desc" data-i18n="mod_desc">
+            Select a module to inspect the actual Android interface rendered on Samsung Galaxy S23. Zero mockups, zero synthetic renders.
+          </p>
+        </div>
+
+        <div class="showcase">
+          <div class="module-tabs" role="tablist" aria-label="App modules">
+            <button type="button" class="module-tab" role="tab" aria-selected="true" data-screen="assets/screen-markup.webp" data-label="MODULE 01 / CANVAS MARKUP" data-meta="NORMALIZED [0..1] · UNDO/REDO">
+              <span class="module-tab__num">01</span>
+              <span>
+                <span class="module-tab__title" data-i18n="tab1_title">Photo Markup Canvas</span>
+                <span class="module-tab__desc" data-i18n="tab1_desc">Pinpoint riser leaks, cracks, and wiring faults with arrows, circles, frames, and numbered callout pins.</span>
+              </span>
+            </button>
+            <button type="button" class="module-tab" role="tab" aria-selected="false" data-screen="assets/screen-pdf.webp" data-label="MODULE 02 / PDF ENGINE" data-meta="A4 &amp; LETTER · 234 MS">
+              <span class="module-tab__num">02</span>
+              <span>
+                <span class="module-tab__title" data-i18n="tab2_title">Executive PDF Preview</span>
+                <span class="module-tab__desc" data-i18n="tab2_desc">Live in-app page preview powered by native PdfRenderer with full Cyrillic &amp; Kazakh glyph fidelity.</span>
+              </span>
+            </button>
+            <button type="button" class="module-tab" role="tab" aria-selected="false" data-screen="assets/screen-punchlist.webp" data-label="MODULE 03 / PUNCH LIST" data-meta="SEVERITY · COST · STATUS">
+              <span class="module-tab__num">03</span>
+              <span>
+                <span class="module-tab__title" data-i18n="tab3_title">Snagging &amp; Punch List</span>
+                <span class="module-tab__desc" data-i18n="tab3_desc">Track Critical, High, Medium, and Resolved items with live cost rollups in your company currency.</span>
+              </span>
+            </button>
+            <button type="button" class="module-tab" role="tab" aria-selected="false" data-screen="assets/screen-dashboard.webp" data-label="MODULE 04 / OFFLINE HUB" data-meta="ROOM SQLITE · 24H TIME">
+              <span class="module-tab__num">04</span>
+              <span>
+                <span class="module-tab__title" data-i18n="tab4_title">Projects Hub</span>
+                <span class="module-tab__desc" data-i18n="tab4_desc">Fast search, status filters, severity summary dots, and instant offline status indicator.</span>
+              </span>
+            </button>
+          </div>
+
+          <div class="instrument-frame">
+            <div class="instrument-frame__bar">
+              <span id="inst-label">MODULE 01 / CANVAS MARKUP</span>
+              <strong id="inst-meta">NORMALIZED [0..1] · UNDO/REDO</strong>
+            </div>
+            <div class="device instrument-device" id="inst-device">
+              <div class="device__screen">
+                <img id="inst-img" src="assets/screen-markup.webp" alt="SiteMint module capture" width="540" height="1116">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Specification Sheet -->
+    <section class="section" id="specifications">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <div class="eyebrow" data-i18n="spec_eyebrow">03 — TECHNICAL SPECIFICATION</div>
+            <h2 class="section__title" data-i18n="spec_title">Zero bloat. Zero storage permissions.</h2>
+          </div>
+          <p class="section__desc" data-i18n="spec_desc">
+            Engineered in pure Kotlin with native Android rendering primitives to stay reliable on budget 4 GB field phones and compliant with modern Android privacy requirements.
+          </p>
+        </div>
+
+        <dl class="spec-ledger">
+          <div class="spec-row">
+            <dt data-i18n="sp1_k">Application ID</dt>
+            <dd><code>com.roboforgestudios.sitemint</code></dd>
+          </div>
+          <div class="spec-row">
+            <dt data-i18n="sp2_k">Data Architecture</dt>
+            <dd data-i18n="sp2_v">100% offline local Room SQLite database &amp; app-private image/PDF files. Zero cloud servers, zero required accounts.</dd>
+          </div>
+          <div class="spec-row">
+            <dt data-i18n="sp3_k">Permissions</dt>
+            <dd data-i18n="sp3_v">Optional <code>CAMERA</code> for in-app capture; Android Photo Picker (<code>PickVisualMedia</code>) for gallery &amp; logo. Zero broad storage permissions; <code>AD_ID</code> removed.</dd>
+          </div>
+          <div class="spec-row">
+            <dt data-i18n="sp4_k">Document Engine</dt>
+            <dd data-i18n="sp4_v">Native Android <code>PdfDocument</code> &amp; <code>StaticLayout</code> · A4 (210×297 mm) and US Letter (8.5×11 in) · Full EN / RU / KK UTF-8 support.</dd>
+          </div>
+          <div class="spec-row">
+            <dt data-i18n="sp5_k">Data Export</dt>
+            <dd data-i18n="sp5_v">Multi-page branded PDF (via <code>FileProvider</code>) and Excel-compatible UTF-8 BOM CSV punch lists.</dd>
+          </div>
+          <div class="spec-row">
+            <dt data-i18n="sp6_k">Readability &amp; Themes</dt>
+            <dd data-i18n="sp6_v">Obsidian Dark (low-light basements) &amp; Daylight Light (outdoor sunlight) · WCAG AA &ge; 4.5:1 contrast · 24-hour time formatting.</dd>
+          </div>
+          <div class="spec-row">
+            <dt data-i18n="sp7_k">Binary Profile</dt>
+            <dd data-i18n="sp7_v">Pure Kotlin / Jetpack Compose · Zero FFmpeg or C++ PDF libs · 16 KB page-size compliant.</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Transparent B2Pro Pricing Ledger -->
+    <section class="section" id="pricing">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <div class="eyebrow" data-i18n="pr_eyebrow">04 — LICENSING</div>
+            <h2 class="section__title" data-i18n="pr_title">Straightforward pricing for working pros.</h2>
+          </div>
+          <p class="section__desc" data-i18n="pr_desc">
+            Start offline with zero card required. Upgrade through Google Play Billing only when you need unlimited white-label reports, company logo branding, and CSV exports.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <div class="plan">
+            <div class="plan__eyebrow">
+              <span data-i18n="p1_name">FIELD FREE</span>
+              <span>SKU: DEFAULT</span>
+            </div>
+            <div class="plan__price">$0</div>
+            <p class="plan__note" data-i18n="p1_note">Everything needed to test SiteMint on real jobsites.</p>
+            <ul class="plan__list">
+              <li data-i18n="p1_f1">Unlimited offline projects &amp; defects</li>
+              <li data-i18n="p1_f2">5 built-in checklists (EN / RU / KK)</li>
+              <li data-i18n="p1_f3">Photo markup (up to 2 photos per issue)</li>
+              <li data-i18n="p1_f4">3 PDF reports per calendar month</li>
+            </ul>
+            <a class="btn btn--ghost plan__cta" href="https://play.google.com/store/apps/details?id=com.roboforgestudios.sitemint" rel="noopener noreferrer" data-i18n="cta_play">Get on Google Play</a>
+          </div>
+
+          <div class="plan plan--featured">
+            <div class="plan__eyebrow">
+              <span data-i18n="p2_name">PRO ANNUAL</span>
+              <span class="plan__tag" data-i18n="p2_badge">3-DAY TRIAL</span>
+            </div>
+            <div class="plan__price">$39.99 <small data-i18n="p2_unit">/ year</small></div>
+            <p class="plan__note" data-i18n="p2_note">Best value for active inspectors, engineers, and contractors.</p>
+            <ul class="plan__list">
+              <li data-i18n="p2_f1">Unlimited branded PDF reports (no watermark)</li>
+              <li data-i18n="p2_f2">Your company logo, contacts &amp; accent color</li>
+              <li data-i18n="p2_f3">Inspector &amp; client on-screen signatures</li>
+              <li data-i18n="p2_f4">Up to 6 photos per issue, custom templates &amp; CSV</li>
+            </ul>
+            <a class="btn btn--mint plan__cta" href="https://play.google.com/store/apps/details?id=com.roboforgestudios.sitemint" rel="noopener noreferrer" data-i18n="p2_cta">Start via Google Play</a>
+          </div>
+
+          <div class="plan">
+            <div class="plan__eyebrow">
+              <span data-i18n="p3_name">PRO LIFETIME</span>
+              <span>ONE-TIME</span>
+            </div>
+            <div class="plan__price">$59.99 <small data-i18n="p3_unit">once</small></div>
+            <p class="plan__note" data-i18n="p3_note">Pay once, keep every Pro feature permanently. Monthly option ($7.99/mo) also available in-app.</p>
+            <ul class="plan__list">
+              <li data-i18n="p3_f1">All Pro Annual capabilities forever</li>
+              <li data-i18n="p3_f2">No recurring renewal management</li>
+              <li data-i18n="p3_f3">Restorable across your Android devices</li>
+              <li data-i18n="p3_f4">Processed securely by Google Play Billing</li>
+            </ul>
+            <a class="btn btn--ghost plan__cta" href="https://play.google.com/store/apps/details?id=com.roboforgestudios.sitemint" rel="noopener noreferrer" data-i18n="p3_cta">Unlock Lifetime</a>
+          </div>
+        </div>
+        <p class="pricing-footnote" data-i18n="pr_foot">
+          USD reference pricing shown. Final local price and taxes are displayed in Google Play before purchase (including regional PPP pricing such as Kazakhstan KZT).
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div class="footer-left">
+        <strong>SiteMint — RoboForge Studios</strong>
+        <span>com.roboforgestudios.sitemint · &copy; 2027</span>
+      </div>
+      <div class="footer-links">
+        <a href="index.html" data-i18n="nav_home">Overview</a>
+        <a href="privacy.html" data-i18n="nav_privacy">Privacy Policy</a>
+        <a href="terms.html" data-i18n="nav_terms">Terms of Service</a>
+        <a href="mailto:support@roboforgestudios.com">support@roboforgestudios.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const I18N = {
+        en: {
+          nav_workflow: "Workflow", nav_specs: "Specifications", nav_pricing: "Pricing",
+          nav_privacy: "Privacy", nav_terms: "Terms", nav_home: "Overview",
+          hero_eyebrow: "SPEC 01 · OFFLINE ANDROID INSPECTION ENGINE",
+          hero_title: "Field photos into client-ready PDF reports. Even six floors underground.",
+          hero_lead: "SiteMint is a precision offline inspection studio for site engineers, apartment handover specialists, architects, and contractors. Annotate defects, collect on-screen signatures, and issue branded A4 or Letter PDF reports without accounts, ads, or cell signal.",
+          cta_play: "Get on Google Play", cta_spec: "Read Technical Spec →",
+          metric_pdf: "A4 PDF render on-device", metric_cloud: "Cloud telemetry & ads", metric_lang: "Trilingual UTF-8 engine",
+          wf_eyebrow: "01 — FIELD WORKFLOW", wf_title: "Built for concrete stairwells, not conference Wi-Fi.",
+          wf_desc: "Every core operation executes directly against local SQLite and app-private storage so teams can inspect, annotate, sign, and hand over a report before leaving the site.",
+          wf1_title: "Structured Checklists", wf1_body: "Start in seconds from 5 localized templates — Apartment Handover, Construction Walkthrough, Home Inspection, Electrical Safety, and Rental Move-In — or build custom Pro lists.",
+          wf2_title: "Vector Photo Markup", wf2_body: "Draw high-contrast arrows, circles, frames, numbered callout pins, and text labels right on each photo. Automatic EXIF orientation fix and memory-safe 1920px downscaling.",
+          wf3_title: "On-Screen Signatures", wf3_body: "Capture smooth inspector and client signatures directly on glass as transparent Bézier PNGs and embed them neatly into the final PDF sign-off block.",
+          wf4_title: "Branded PDF & CSV", wf4_body: "Generate paginated A4 or US Letter reports with company logo, KPI summary tiles, severity tags, cost estimates, and Excel-ready UTF-8 BOM CSV exports.",
+          mod_eyebrow: "02 — INSTRUMENT INSPECTION", mod_title: "Real device captures from the production build.",
+          mod_desc: "Select a module to inspect the actual Android interface rendered on Samsung Galaxy S23. Zero mockups, zero synthetic renders.",
+          tab1_title: "Photo Markup Canvas", tab1_desc: "Pinpoint riser leaks, cracks, and wiring faults with arrows, circles, frames, and numbered callout pins.",
+          tab2_title: "Executive PDF Preview", tab2_desc: "Live in-app page preview powered by native PdfRenderer with full Cyrillic & Kazakh glyph fidelity.",
+          tab3_title: "Snagging & Punch List", tab3_desc: "Track Critical, High, Medium, and Resolved items with live cost rollups in your company currency.",
+          tab4_title: "Projects Hub", tab4_desc: "Fast search, status filters, severity summary dots, and instant offline status indicator.",
+          spec_eyebrow: "03 — TECHNICAL SPECIFICATION", spec_title: "Zero bloat. Zero storage permissions.",
+          spec_desc: "Engineered in pure Kotlin with native Android rendering primitives to stay reliable on budget 4 GB field phones and compliant with modern Android privacy requirements.",
+          sp1_k: "Application ID", sp2_k: "Data Architecture", sp3_k: "Permissions", sp4_k: "Document Engine", sp5_k: "Data Export", sp6_k: "Readability & Themes", sp7_k: "Binary Profile",
+          sp2_v: "100% offline local Room SQLite database & app-private image/PDF files. Zero cloud servers, zero required accounts.",
+          sp3_v: "Optional CAMERA for in-app capture; Android Photo Picker (PickVisualMedia) for gallery & logo. Zero broad storage permissions; AD_ID removed.",
+          sp4_v: "Native Android PdfDocument & StaticLayout · A4 (210×297 mm) and US Letter (8.5×11 in) · Full EN / RU / KK UTF-8 support.",
+          sp5_v: "Multi-page branded PDF (via FileProvider) and Excel-compatible UTF-8 BOM CSV punch lists.",
+          sp6_v: "Obsidian Dark (low-light basements) & Daylight Light (outdoor sunlight) · WCAG AA ≥ 4.5:1 contrast · 24-hour time formatting.",
+          sp7_v: "Pure Kotlin / Jetpack Compose · Zero FFmpeg or C++ PDF libs · 16 KB page-size compliant.",
+          pr_eyebrow: "04 — LICENSING", pr_title: "Straightforward pricing for working pros.",
+          pr_desc: "Start offline with zero card required. Upgrade through Google Play Billing only when you need unlimited white-label reports, company logo branding, and CSV exports.",
+          p1_name: "FIELD FREE", p1_note: "Everything needed to test SiteMint on real jobsites.",
+          p1_f1: "Unlimited offline projects & defects", p1_f2: "5 built-in checklists (EN / RU / KK)", p1_f3: "Photo markup (up to 2 photos per issue)", p1_f4: "3 PDF reports per calendar month",
+          p2_name: "PRO ANNUAL", p2_badge: "3-DAY TRIAL", p2_unit: "/ year", p2_note: "Best value for active inspectors, engineers, and contractors.",
+          p2_f1: "Unlimited branded PDF reports (no watermark)", p2_f2: "Your company logo, contacts & accent color", p2_f3: "Inspector & client on-screen signatures", p2_f4: "Up to 6 photos per issue, custom templates & CSV",
+          p2_cta: "Start via Google Play",
+          p3_name: "PRO LIFETIME", p3_unit: "once", p3_note: "Pay once, keep every Pro feature permanently. Monthly option ($7.99/mo) also available in-app.",
+          p3_f1: "All Pro Annual capabilities forever", p3_f2: "No recurring renewal management", p3_f3: "Restorable across your Android devices", p3_f4: "Processed securely by Google Play Billing",
+          p3_cta: "Unlock Lifetime",
+          pr_foot: "USD reference pricing shown. Final local price and taxes are displayed in Google Play before purchase (including regional PPP pricing such as Kazakhstan KZT)."
+        },
+        ru: {
+          nav_workflow: "Процесс", nav_specs: "Спецификация", nav_pricing: "Тарифы",
+          nav_privacy: "Приватность", nav_terms: "Условия", nav_home: "Обзор",
+          hero_eyebrow: "SPEC 01 · ОФЛАЙН-ДВИЖОК ОСМОТРОВ ДЛЯ ANDROID",
+          hero_title: "Фото с объекта — в готовый PDF-отчёт. Даже на минус шестом этаже.",
+          hero_lead: "SiteMint — полевая офлайн-студия для инженеров технадзора, приёмщиков квартир, архитекторов и подрядчиков. Разметка дефектов на фото, подписи на экране и брендированные отчёты A4 / Letter без аккаунтов, рекламы и интернета.",
+          cta_play: "Открыть в Google Play", cta_spec: "Техническая спецификация →",
+          metric_pdf: "Генерация A4 PDF локально", metric_cloud: "Облачная телеметрия и реклама", metric_lang: "Трёхъязычный UTF-8 движок",
+          wf_eyebrow: "01 — РАБОЧИЙ ПРОЦЕСС", wf_title: "Создано для бетонных лестниц, а не для офисного Wi-Fi.",
+          wf_desc: "Все ключевые операции работают с локальной SQLite и закрытым хранилищем приложения — отчёт можно собрать, подписать и отправить прямо на объекте.",
+          wf1_title: "Готовые чек-листы", wf1_body: "Старт за секунды с 5 шаблонами: приёмка квартиры, дефектная ведомость, осмотр дома, электробезопасность и аренда — плюс свои Pro-шаблоны.",
+          wf2_title: "Векторные пометки на фото", wf2_body: "Стрелки, круги, рамки, нумерованные метки и подписи прямо поверх снимка. Автоповорот EXIF и безопасное сжатие до 1920 px без OOM.",
+          wf3_title: "Подписи на экране", wf3_body: "Плавные подписи инспектора и клиента сохраняются в прозрачный Bézier PNG и аккуратно встраиваются в финальную страницу PDF.",
+          wf4_title: "Брендированный PDF и CSV", wf4_body: "Многостраничные акты A4 или Letter с логотипом, KPI-плитками, критичностью, оценкой стоимости и выгрузкой CSV (UTF-8 BOM для Excel).",
+          mod_eyebrow: "02 — ИНТЕРФЕЙС В РАБОТЕ", mod_title: "Реальные снимки экрана из рабочей сборки.",
+          mod_desc: "Переключайте модули, чтобы посмотреть живой интерфейс Android на Samsung Galaxy S23. Никаких синтетических макетов.",
+          tab1_title: "Холст разметки фото", tab1_desc: "Отмечайте течи, трещины и дефекты проводки стрелками, кругами, рамками и нумерованными пинами.",
+          tab2_title: "Превью PDF-отчёта", tab2_desc: "Встроенный просмотр страниц через нативный PdfRenderer с чёткими кириллическими и казахскими шрифтами.",
+          tab3_title: "Дефектная ведомость", tab3_desc: "Контроль критичных, высоких и устранённых замечаний с автоматическим подсчётом стоимости в вашей валюте.",
+          tab4_title: "Центр проектов", tab4_desc: "Мгновенный поиск, фильтры статусов, индикаторы критичности и 24-часовой формат времени.",
+          spec_eyebrow: "03 — ТЕХНИЧЕСКАЯ СПЕЦИФИКАЦИЯ", spec_title: "Ноль лишнего веса. Ноль разрешений на память.",
+          spec_desc: "Чистый Kotlin и нативные примитивы Android для стабильной работы на бюджетных смартфонах с 4 ГБ ОЗУ.",
+          sp1_k: "ID пакета", sp2_k: "Архитектура данных", sp3_k: "Разрешения", sp4_k: "Движок отчётов", sp5_k: "Экспорт данных", sp6_k: "Читаемость и темы", sp7_k: "Профиль сборки",
+          sp2_v: "Локальная база Room SQLite и внутреннее хранилище файлов. Без облачных серверов и обязательных аккаунтов.",
+          sp3_v: "Опциональная CAMERA для съёмки и Android Photo Picker (PickVisualMedia) для галереи и логотипа. Без storage-разрешений; AD_ID удалён.",
+          sp4_v: "Нативный Android PdfDocument и StaticLayout · A4 (210×297 мм) и Letter · Полная поддержка EN / RU / KK UTF-8.",
+          sp5_v: "Многостраничный брендированный PDF (через FileProvider) и таблица CSV с UTF-8 BOM для Excel.",
+          sp6_v: "Тёмная тема Obsidian и светлая Daylight для солнца · Контраст WCAG AA ≥ 4.5:1 · 24-часовое время.",
+          sp7_v: "Чистый Kotlin / Jetpack Compose · Без FFmpeg и C++ PDF-библиотек · Совместимость со страницами 16 КБ.",
+          pr_eyebrow: "04 — ЛИЦЕНЗИРОВАНИЕ", pr_title: "Понятные тарифы для профессионалов.",
+          pr_desc: "Начните офлайн без привязки карты. Подключайте Pro через Google Play, когда нужны безлимитные отчёты с логотипом компании и экспорт CSV.",
+          p1_name: "БАЗОВЫЙ", p1_note: "Всё необходимое для проверки SiteMint на реальных объектах.",
+          p1_f1: "Безлимитные офлайн-проекты и дефекты", p1_f2: "5 встроенных чек-листов (EN / RU / KK)", p1_f3: "Пометки на фото (до 2 фото на дефект)", p1_f4: "3 PDF-отчёта в календарный месяц",
+          p2_name: "PRO ГОДОВОЙ", p2_badge: "ПРОБА 3 ДНЯ", p2_unit: "/ год", p2_note: "Оптимальный выбор для инспекторов, прорабов и подрядчиков.",
+          p2_f1: "Безлимитные PDF-отчёты без водяного знака", p2_f2: "Логотип компании, контакты и цвет бренда", p2_f3: "Подписи инспектора и клиента на экране", p2_f4: "До 6 фото на дефект, свои шаблоны и CSV",
+          p2_cta: "Оформить в Google Play",
+          p3_name: "PRO НАВСЕГДА", p3_unit: "разово", p3_note: "Разовая оплата без подписок. В приложении также доступен помесячный план ($7.99/мес).",
+          p3_f1: "Все возможности Pro навсегда", p3_f2: "Никаких регулярных списаний", p3_f3: "Восстановление на ваших Android-устройствах", p3_f4: "Безопасная оплата через Google Play Billing",
+          p3_cta: "Открыть Lifetime",
+          pr_foot: "Указаны ориентировочные цены в USD. Точная сумма в местной валюте (включая региональные цены, например, KZT для Казахстана) отображается в Google Play до оплаты."
+        },
+        kk: {
+          nav_workflow: "Үдеріс", nav_specs: "Сипаттама", nav_pricing: "Тарифтер",
+          nav_privacy: "Құпиялылық", nav_terms: "Шарттар", nav_home: "Шолу",
+          hero_eyebrow: "SPEC 01 · ANDROID-ҚА АРНАЛҒАН ОФЛАЙН ТЕКСЕРУ ҚҰРАЛЫ",
+          hero_title: "Нысан суреттерінен дайын PDF-есеп. Интернетсіз жертөледе де.",
+          hero_lead: "SiteMint — техқадағалау инженерлері, пәтер қабылдаушылар, сәулетшілер және мердігерлерге арналған офлайн студия. Ақауларды фотода белгілеңіз, экранда қолтаңба жинаңыз және тіркеусіз A4 / Letter PDF актісін шығарыңыз.",
+          cta_play: "Google Play-ден жүктеу", cta_spec: "Техникалық сипаттама →",
+          metric_pdf: "A4 PDF локалды жасалуы", metric_cloud: "Бұлт телеметриясы мен жарнама", metric_lang: "Үш тілді UTF-8 қозғалтқышы",
+          wf_eyebrow: "01 — ЖҰМЫС ҮДЕРІСІ", wf_title: "Кеңсе Wi-Fi-ына емес, нақты құрылыс алаңына арналған.",
+          wf_desc: "Барлық негізгі әрекеттер құрылғыдағы SQLite базасымен жұмыс істейді — есепті нысаннан шықпай-ақ дайындап, қол қойып тапсыра аласыз.",
+          wf1_title: "Дайын чек-листтер", wf1_body: "5 дайын үлгімен бірден бастаңыз: пәтер қабылдау, құрылыс аралау, үй инспекциясы, электр қауіпсіздігі және жалдау — немесе жеке тізім жасаңыз.",
+          wf2_title: "Фотодағы вектор белгілер", wf2_body: "Әр суретке бағдарша, шеңбер, жақтау, нөмірлі белгі және мәтін салыңыз. EXIF автобұру және 1920 px қауіпсіз сығу.",
+          wf3_title: "Экрандағы қолтаңба", wf3_body: "Инспектор мен тапсырыс берушінің қолтаңбасын Bézier PNG ретінде сақтап, PDF-тің соңғы бетіне енгізіңіз.",
+          wf4_title: "Брендті PDF және CSV", wf4_body: "Логотипі, KPI көрсеткіштері, маңыздылығы, құн бағасы және Excel-ге арналған UTF-8 BOM CSV экспорты бар A4 / Letter есептер.",
+          mod_eyebrow: "02 — ИНТЕРФЕЙС ШОЛУЫ", mod_title: "Нақты жұмыс нұсқасының скриншоттары.",
+          mod_desc: "Samsung Galaxy S23 смартфонында түсірілген шынайы Android интерфейсін көру үшін модульді таңдаңыз.",
+          tab1_title: "Фото белгілеу кенебі", tab1_desc: "Су ағуын, жарықтарды және электр ақауларын бағдарша, шеңбер және нөмірлі белгімен нақты көрсетіңіз.",
+          tab2_title: "PDF-есеп алдын ала қарау", tab2_desc: "Нативті PdfRenderer негізіндегі қарау, қазақ және кирилл қаріптері толық әрі анық көрсетіледі.",
+          tab3_title: "Ақаулар тізімі", tab3_desc: "Сыни, жоғары және шешілген ақауларды компания валютасындағы құн есебімен бақылаңыз.",
+          tab4_title: "Жобалар орталығы", tab4_desc: "Жылдам іздеу, мәртебе сүзгілері, маңыздылық нүктелері және 24 сағаттық уақыт.",
+          spec_eyebrow: "03 — ТЕХНИКАЛЫҚ СИПАТТАМА", spec_title: "Артық салмақсыз. Жад рұқсаттарынсыз.",
+          spec_desc: "Қарапайым 4 ГБ Android смартфондарында да тұрақты жұмыс істеу үшін таза Kotlin-мен жазылған.",
+          sp1_k: "Қолданба ID", sp2_k: "Деректер архитектурасы", sp3_k: "Рұқсаттар", sp4_k: "Құжат қозғалтқышы", sp5_k: "Экспорт", sp6_k: "Тақырыптар мен оқылу", sp7_k: "Жинақ профилі",
+          sp2_v: "Локалды Room SQLite базасы және құрылғы ішіндегі файлдар. Бұлт сервері және міндетті аккаунт жоқ.",
+          sp3_v: "Камера міндетті емес (CAMERA); галерея мен логотип үшін Android Photo Picker (PickVisualMedia). AD_ID жойылған.",
+          sp4_v: "Нативті Android PdfDocument және StaticLayout · A4 (210×297 мм) және Letter · EN / RU / KK UTF-8 толық қолдауы.",
+          sp5_v: "FileProvider арқылы көп бетті PDF және Excel-ге үйлесімді UTF-8 BOM CSV.",
+          sp6_v: "Қараңғы Obsidian және күн сәулесіне арналған ашық Daylight тақырыбы · WCAG AA ≥ 4.5:1 контраст.",
+          sp7_v: "Таза Kotlin / Jetpack Compose · FFmpeg және ауыр C++ кітапханасы жоқ · 16 КБ үйлесімділік.",
+          pr_eyebrow: "04 — ЛИЦЕНЗИЯЛАУ", pr_title: "Кәсіпқойларға арналған ашық баға.",
+          pr_desc: "Картасыз офлайн бастаңыз. Шексіз логотипті PDF және CSV экспорты қажет болғанда ғана Google Play арқылы Pro қосыңыз.",
+          p1_name: "БАЗАЛЫҚ", p1_note: "SiteMint-ті нақты нысанда сынауға толық жеткілікті.",
+          p1_f1: "Шексіз офлайн жобалар мен ақаулар", p1_f2: "5 дайын чек-лист (EN / RU / KK)", p1_f3: "Фото белгілеу (ақауға 2 фотоға дейін)", p1_f4: "Айына 3 PDF-есеп",
+          p2_name: "PRO ЖЫЛДЫҚ", p2_badge: "3 КҮН СЫНАҚ", p2_unit: "/ жыл", p2_note: "Инспекторлар, инженерлер мен мердігерлер үшін ең тиімді таңдау.",
+          p2_f1: "Су белгісіз шексіз брендингті PDF", p2_f2: "Компания логотипі, байланыс және түс", p2_f3: "Инспектор мен клиент қолтаңбасы", p2_f4: "Ақауға 6 фото, жеке үлгілер және CSV",
+          p2_cta: "Google Play арқылы бастау",
+          p3_name: "PRO МӘҢГІ", p3_unit: "бір рет", p3_note: "Бір реттік төлем. Қолданбада айлық тариф те ($7.99/ай) қолжетімді.",
+          p3_f1: "Барлық Pro мүмкіндіктері шексіз", p3_f2: "Ай сайынғы төлемді бақылау қажет емес", p3_f3: "Android құрылғыларыңызда қалпына келтіру", p3_f4: "Google Play Billing арқылы қауіпсіз төлем",
+          p3_cta: "Lifetime ашу",
+          pr_foot: "Көрсетілген баға USD-дегі бағдар. Нақты жергілікті баға (Қазақстан үшін KZT қоса алғанда) төлем алдында Google Play-де көрсетіледі."
+        }
+      };
+
+      const buttons = document.querySelectorAll(".lang-switch button");
+      function applyLang(lang) {
+        const dict = I18N[lang] || I18N.en;
+        document.documentElement.lang = lang;
+        document.querySelectorAll("[data-i18n]").forEach((el) => {
+          const key = el.getAttribute("data-i18n");
+          if (dict[key]) el.textContent = dict[key];
+        });
+        buttons.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.lang === lang)));
+        try { localStorage.setItem("sitemint_lang", lang); } catch (_) {}
+      }
+
+      buttons.forEach((btn) => btn.addEventListener("click", () => applyLang(btn.dataset.lang)));
+      let saved = "en";
+      try { saved = localStorage.getItem("sitemint_lang") || "en"; } catch (_) {}
+      if (I18N[saved]) applyLang(saved);
+
+      const tabs = document.querySelectorAll(".module-tab");
+      const instImg = document.getElementById("inst-img");
+      const instDevice = document.getElementById("inst-device");
+      const instLabel = document.getElementById("inst-label");
+      const instMeta = document.getElementById("inst-meta");
+
+      tabs.forEach((tab) => {
+        tab.addEventListener("click", () => {
+          tabs.forEach((t) => t.setAttribute("aria-selected", "false"));
+          tab.setAttribute("aria-selected", "true");
+          instDevice.classList.add("is-switching");
+          setTimeout(() => {
+            instImg.src = tab.dataset.screen;
+            instLabel.textContent = tab.dataset.label;
+            instMeta.textContent = tab.dataset.meta;
+            instDevice.classList.remove("is-switching");
+          }, 120);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
